@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+#Logo{
+    margin-top: 10px;
+    margin-left: 40px;
+    font-size: 30px;
+    font-weight: bolder;
+    color: rgb(33, 33, 104);
+    text-decoration: none;
+}
+.navbar ul{
+    font-size: 17px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+   
+}
+ul li a{
+    text-decoration: none;
+}
+#Username{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-right: 40px;
+    font-size: 15px;
+    padding: 8px;
+    background-color: rgba(121, 206, 178, 0.4);
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    color: rgb(48, 130, 130);
+}
+.wash{
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+   
+}
+.section{
+    object-fit: cover;
+    width: 400px;
+    height: 350px;
+   flex-wrap: wrap;
+    padding: 10px;
+}
+h1{
+    font-size: 35px;
+    font-weight: bolder;
+}
+h1 ~h1{
+    color: rgb(50, 144, 181);
+}
+p{
+    font-size: 20px;
+    font-weight: 200;
+}
+.image{
+   
+    width: 400px;
+    height: 350px;
+   
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+button{
+    margin-top: 20px;
+    padding: 10px;
+    background-color:#0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+button:hover{
+    background-color: #0ea5e9;
+    transform:scale(1.25) rotate(-3deg) translateY(-3px);
+    box-shadow: 0 10px 20px rgba(14, 165, 233, 0.28);
+}
